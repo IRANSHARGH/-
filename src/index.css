@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Tahoma", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0b0b0b;
+  --color-charcoal: #171717;
+  --color-surface: #1f1f1f;
+  --color-gold: #d4af37;
+  --color-gold-light: #e5c76b;
+  --color-gold-dark: #a68523;
+  --color-ink-primary: #f5f5f5;
+  --color-ink-secondary: #cccccc;
+  --color-elevator-blue: #263b50;
+  --color-walnut: #755238;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0b0b0b;
+    color: #f5f5f5;
+    overflow-x: clip;
+    font-feature-settings: "ss01" on;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 2px;
+  }
+}
+
+.btn-gold-gradient {
+  background: linear-gradient(135deg, #d4af37, #b38e24);
+  color: #0b0b0b;
+  transition: background 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-gradient:hover {
+  background: #e5c76b;
+  transform: translateY(-1px);
+}
+
+/* Controlled architectural glass framing for brand crest on About page */
+.glass-logo-stage {
+  position: relative;
+  isolation: isolate;
+}
+
+.glass-logo-stage::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  z-index: -1;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 35% 30%,
+    rgba(212, 175, 55, 0.18),
+    transparent 60%
+  );
+  filter: blur(22px);
+  pointer-events: none;
+}
+
+.glass-logo-frame {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.025) 50%,
+    rgba(212, 175, 55, 0.045) 100%
+  );
+  backdrop-filter: blur(16px) saturate(125%);
+  -webkit-backdrop-filter: blur(16px) saturate(125%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 20px 44px -18px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+/* Clean square luxury architectural framing for landing page logo */
+.landing-square-logo-frame {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.015) 55%,
+    rgba(212, 175, 55, 0.07) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  box-shadow:
+    0 32px 90px -28px rgba(0, 0, 0, 0.95),
+    0 0 60px -24px rgba(212, 175, 55, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.landing-cta-btn {
+  background: linear-gradient(135deg, #d4af37 0%, #c19929 52%, #e5c76b 100%);
+  color: #0b0b0b;
+  box-shadow: 0 12px 32px -12px rgba(212, 175, 55, 0.55);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.2s ease;
+}
+
+.landing-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px -12px rgba(212, 175, 55, 0.7);
+  filter: brightness(1.05);
+}
+
+.landing-cta-btn:active {
+  transform: translateY(0);
+}
+
+@keyframes landingFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.landing-enter {
+  animation: landingFadeUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Smooth compositor-only mobile drawer animation */
+@keyframes drawerSlideInRtl {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.mobile-drawer-panel {
+  animation: drawerSlideInRtl 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.mobile-drawer-backdrop {
+  animation: fadeInBackdrop 0.18s ease-out forwards;
+}
+
+.tabular-persian {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
