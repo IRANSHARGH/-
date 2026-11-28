@@ -70,7 +70,7 @@ export function PhoneModal({ isOpen, onClose }: PhoneModalProps) {
               تماس مستقیم با مجموعه
             </h2>
             <p className="text-sm text-[#E5C76B] font-medium">
-              {BRAND_INFO.manager} · {BRAND_INFO.name}
+              {BRAND_INFO.name}
             </p>
           </div>
 
@@ -92,24 +92,20 @@ export function PhoneModal({ isOpen, onClose }: PhoneModalProps) {
                 key={phone.id}
                 className="py-3.5 first:pt-0 last:pb-0 flex items-center justify-between gap-3"
               >
-                <div className="space-y-0.5">
-                  <span className="block text-xs text-neutral-400">
-                    {phone.label}
-                  </span>
-                  <a
-                    href={`tel:${phone.tel}`}
-                    dir="ltr"
-                    className="inline-block text-lg font-bold text-[#F5F5F5] hover:text-[#E5C76B] transition-colors tabular-persian tracking-wide"
-                  >
-                    {formatPhoneDisplay(phone.number)}
-                  </a>
-                </div>
+                <a
+                  href={`tel:${phone.tel}`}
+                  dir="ltr"
+                  aria-label={`تماس با شماره ${phone.number}`}
+                  className="inline-block text-lg font-bold text-[#F5F5F5] hover:text-[#E5C76B] transition-colors tabular-persian tracking-wide"
+                >
+                  {formatPhoneDisplay(phone.number)}
+                </a>
 
                 <div className="flex items-center gap-2 shrink-0">
                   <button
                     type="button"
                     onClick={() => handleCopy(phone.number, phone.id)}
-                    aria-label={`کپی ${phone.label}`}
+                    aria-label={`کپی شماره ${phone.number}`}
                     className="inline-flex items-center gap-1 min-h-[38px] px-3 py-1.5 rounded-lg border border-neutral-700 hover:border-[#D4AF37]/60 bg-[#0B0B0B] text-xs text-[#F5F5F5] transition-colors cursor-pointer"
                   >
                     {isCopied ? (
@@ -126,7 +122,7 @@ export function PhoneModal({ isOpen, onClose }: PhoneModalProps) {
                   </button>
                   <a
                     href={`tel:${phone.tel}`}
-                    aria-label={`تماس مستقیم با ${phone.label}`}
+                    aria-label={`تماس با شماره ${phone.number}`}
                     className="btn-gold-gradient inline-flex items-center justify-center w-9 h-9 rounded-lg"
                   >
                     <Phone className="w-4 h-4" aria-hidden="true" />

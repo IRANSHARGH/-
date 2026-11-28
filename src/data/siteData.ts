@@ -23,7 +23,6 @@ export interface PortfolioItem {
 
 export interface PhoneEntry {
   id: string;
-  label: string;
   number: string;
   tel: string;
 }
@@ -53,9 +52,9 @@ export const BRAND_INFO = {
 };
 
 export const PHONE_NUMBERS: PhoneEntry[] = [
-  { id: 'phone-1', label: 'مشاوره و کارشناسی', number: '09195068613', tel: '+989195068613' },
-  { id: 'phone-2', label: 'فروش و هماهنگی اجرا', number: '09358951889', tel: '+989358951889' },
-  { id: 'phone-3', label: 'پشتیبانی و پیگیری', number: '09200693716', tel: '+989200693716' },
+  { id: 'phone-1', number: '09195068613', tel: '+989195068613' },
+  { id: 'phone-2', number: '09358951889', tel: '+989358951889' },
+  { id: 'phone-3', number: '09200693716', tel: '+989200693716' },
 ];
 
 export const HERO_HIGHLIGHTS = [

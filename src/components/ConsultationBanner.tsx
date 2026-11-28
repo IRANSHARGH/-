@@ -1,5 +1,5 @@
 import { ArrowLeft, Phone } from 'lucide-react';
-import { BRAND_INFO, PHONE_NUMBERS } from '../data/siteData';
+import { PHONE_NUMBERS } from '../data/siteData';
 import { buildContactUrl } from '../data/routes';
 import { formatPhoneDisplay } from '../utils/persian';
 
@@ -12,7 +12,7 @@ interface ConsultationBannerProps {
 
 export function ConsultationBanner({
   title = 'نیاز به بازدید فنی و کارشناسی رایگان دارید؟',
-  description = `برای بررسی فضای ساختمان و دریافت برآورد هزینه مستقیم با ${BRAND_INFO.manager} هماهنگ کنید.`,
+  description = 'برای کارشناسی رایگان و مشاوره با ما تماس بگیرید.',
   serviceParam = 'assessment',
   onOpenPhoneModal,
 }: ConsultationBannerProps) {
@@ -52,6 +52,7 @@ export function ConsultationBanner({
             primaryPhone && (
               <a
                 href={`tel:${primaryPhone.tel}`}
+                aria-label={`تماس با شماره ${primaryPhone.number}`}
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#F5F5F5] hover:text-[#E5C76B] transition-colors whitespace-nowrap"
               >
                 <Phone className="w-4 h-4 text-[#D4AF37] shrink-0" aria-hidden="true" />

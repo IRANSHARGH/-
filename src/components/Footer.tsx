@@ -47,7 +47,7 @@ export function Footer({ hideContactHub = false }: FooterProps) {
               </a>
 
               <p className="text-sm text-[#CCCCCC] leading-relaxed max-w-md">
-                برای هماهنگی بازدید و کارشناسی رایگان با مدیریت ({BRAND_INFO.manager}) تماس بگیرید یا درخواست خود را ثبت کنید.
+                برای کارشناسی رایگان و مشاوره با ما تماس بگیرید.
               </p>
 
               <div className="pt-1">
@@ -63,19 +63,17 @@ export function Footer({ hideContactHub = false }: FooterProps) {
 
             <div className="lg:col-span-6 space-y-3">
               <h3 className="text-xs font-semibold text-[#D4AF37]">
-                شماره‌های تماس مستقیم · {BRAND_INFO.manager}
+                شماره‌های تماس مستقیم
               </h3>
               <div className="divide-y divide-neutral-800/80 border-y border-neutral-800/80">
                 {PHONE_NUMBERS.map((phone) => (
                   <a
                     key={phone.id}
                     href={`tel:${phone.tel}`}
-                    className="flex items-center justify-between gap-3 py-3 text-sm text-[#CCCCCC] hover:text-[#E5C76B] transition-colors"
+                    aria-label={`تماس با شماره ${phone.number}`}
+                    className="flex items-center gap-3 py-3 text-sm text-[#CCCCCC] hover:text-[#E5C76B] transition-colors"
                   >
-                    <span className="inline-flex items-center gap-2 text-xs sm:text-sm text-neutral-400">
-                      <Phone className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" aria-hidden="true" />
-                      <span>{phone.label}</span>
-                    </span>
+                    <Phone className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" aria-hidden="true" />
                     <span
                       dir="ltr"
                       className="font-bold text-[#F5F5F5] tabular-persian tracking-wide"
