@@ -73,12 +73,12 @@ test('all 12 multi-page HTML files exist, have RTL fa attributes, unique SEO tit
     const html = fs.readFileSync(htmlPath, 'utf8');
     assert.match(html, /<html[^>]+lang="fa"[^>]+dir="rtl"/, `Missing fa RTL on ${route.file}`);
     assert.match(html, /rel="icon"[^>]+favicon\.svg/, `Missing favicon on ${route.file}`);
-    assert.match(html, /rel="canonical"\s+href="https:\/\/a-sahihi\.github\.io\/-\//, `Missing canonical on ${route.file}`);
+    assert.match(html, /rel="canonical"\s+href="https:\/\/iranshargh\.github\.io\/-\//, `Missing canonical on ${route.file}`);
     assert.match(html, /property="og:title"/, `Missing og:title on ${route.file}`);
-    assert.match(html, /property="og:url"\s+content="https:\/\/a-sahihi\.github\.io\/-\//, `Missing og:url on ${route.file}`);
+    assert.match(html, /property="og:url"\s+content="https:\/\/iranshargh\.github\.io\/-\//, `Missing og:url on ${route.file}`);
     assert.match(html, /property="og:locale"\s+content="fa_IR"/, `Missing og:locale on ${route.file}`);
-    assert.match(html, /property="og:image"\s+content="https:\/\/a-sahihi\.github\.io\/-\/assets\/aistudio\//, `Missing og:image on ${route.file}`);
-    assert.match(html, /name="twitter:image"\s+content="https:\/\/a-sahihi\.github\.io\/-\/assets\/aistudio\//, `Missing twitter:image on ${route.file}`);
+    assert.match(html, /property="og:image"\s+content="https:\/\/iranshargh\.github\.io\/-\/assets\/aistudio\//, `Missing og:image on ${route.file}`);
+    assert.match(html, /name="twitter:image"\s+content="https:\/\/iranshargh\.github\.io\/-\/assets\/aistudio\//, `Missing twitter:image on ${route.file}`);
 
     const titleMatch = html.match(/<title>([^<]+)<\/title>/);
     assert.ok(titleMatch && titleMatch[1].trim().length > 10, `Missing title on ${route.file}`);
