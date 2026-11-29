@@ -149,7 +149,7 @@ export const SUB_CATEGORY_LABELS: Record<SubCategory, string> = {
   'accessibility-stair': 'معلول‌بر و پله‌پیما',
   'control-mechanics': 'تابلو برق',
   'ceiling-lighting': 'سقف چوبی و نورپردازی',
-  'cabinet-mdf': 'کابینت و کمد MDF',
+  'cabinet-mdf': 'کابینت و کم MDF',
 };
 
 // All 51 verified uploaded photos (39 elevators + 12 wood decorations)
@@ -657,7 +657,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'کابینت دیواری ریلی MDF طرح چوب گردو',
     category: 'wood',
     subCategory: 'cabinet-mdf',
-    subCategoryLabel: 'کابینت و کمد MDF',
+    subCategoryLabel: 'کابینت و کم MDF',
     description: 'ساخت و نصب کابینت دیواری با درب‌های ریلی روان و یراق‌آلات استیل.',
     src: '/assets/aistudio/wood10_c60e5f18.jpg',
   },
@@ -667,7 +667,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'جزئیات ریل و طبقه‌بندی داخلی کمد MDF',
     category: 'wood',
     subCategory: 'cabinet-mdf',
-    subCategoryLabel: 'کابینت و کمد MDF',
+    subCategoryLabel: 'کابینت و کم MDF',
     description: 'اجرای دقیق قفسه‌بندی داخلی، ریل آلومینیومی و دستگیره توکار استیل.',
     src: '/assets/aistudio/wood11_614938c6.jpg',
   },
@@ -677,7 +677,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     title: 'کابینت زیرسینک و آبچکان MDF سفارشی',
     category: 'wood',
     subCategory: 'cabinet-mdf',
-    subCategoryLabel: 'کابینت و کمد MDF',
+    subCategoryLabel: 'کابینت و کم MDF',
     description: 'ساخت کابینت زمینی و دیواری آشپزخانه با درب ریلی کم‌جا و طرح چوب طبیعی.',
     src: '/assets/aistudio/wood12_d686131d.jpg',
   },

@@ -148,7 +148,7 @@ export function PortfolioSection({
                   setSearchQuery(e.target.value);
                   setVisibleCount(INITIAL_VISIBLE_COUNT);
                 }}
-                placeholder="جست‌وجو (مسکونی، معلول‌بر، سقف، کمد)..."
+                placeholder="جست‌وجو (مسکونی، معلول‌بر، سقف، کم)..."
                 className="w-full min-h-[44px] pr-10 pl-10 py-2.5 rounded-xl border border-neutral-800 bg-[#171717] text-sm text-[#F5F5F5] placeholder:text-neutral-500 focus:border-[#D4AF37] focus:outline-none transition-colors"
               />
               {searchQuery && (

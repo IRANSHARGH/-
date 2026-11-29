@@ -172,7 +172,7 @@ export const PRIMARY_NAV_ITEMS: NavItemConfig[] = [
       {
         id: 'portfolio-wood',
         label: 'نمونه‌کارهای چوبی',
-        description: 'سقف چوبی، نورپردازی مخفی و کمد MDF',
+        description: 'سقف چوبی، نورپردازی مخفی و کم MDF',
         href: SITE_ROUTES['portfolio-wood'].path,
       },
     ],
