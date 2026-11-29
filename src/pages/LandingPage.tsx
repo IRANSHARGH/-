@@ -30,31 +30,15 @@ export function LandingPage() {
   return (
     <div
       data-testid="landing-root"
-      className="relative min-h-[100dvh] w-full overflow-hidden flex flex-col bg-[#0B0B0B] text-[#F5F5F5]"
+      className="relative min-h-[100dvh] w-full overflow-x-hidden overflow-y-auto flex flex-col bg-[#0B0B0B] text-[#F5F5F5]"
     >
-      {/* Full-Screen Centered Square Brand Logo Background with Controlled Glassmorphism */}
+      {/* Ambient Background Halo & Vignette Only (Decorative Layer) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none fixed inset-0 z-0 flex items-start sm:items-center justify-center pt-[4.75rem] sm:pt-0 overflow-hidden"
+        className="pointer-events-none select-none fixed inset-0 z-0 overflow-hidden"
       >
         {/* Subtle Gold Ambient Depth Halo */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(212,175,55,0.16)_0%,rgba(23,23,23,0.28)_44%,rgba(11,11,11,0.97)_84%)]" />
-
-        {/* Square Architectural Glass Container Holding the Real Uncropped Square Logo */}
-        <div className="landing-square-logo-frame relative aspect-square w-[min(84vw,360px)] sm:w-[min(68vh,620px)] lg:w-[min(70vh,660px)] rounded-3xl p-2 sm:p-3 overflow-hidden sm:-translate-y-8">
-          <div className="w-full h-full rounded-2xl overflow-hidden bg-black">
-            <img
-              src={withBase(BRAND_INFO.logoSrc)}
-              alt="لوگوی گروه صنعتی ایران شرق — بالابر آسانسوری و دکوراسیون داخلی"
-              width={1024}
-              height={1024}
-              loading="eager"
-              decoding="async"
-              fetchPriority="high"
-              className="w-full h-full object-contain opacity-[0.88]"
-            />
-          </div>
-        </div>
 
         {/* Subtle Bottom Vignette Enhancing Foreground Glass Legibility */}
         <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(11,11,11,0.22)_0%,rgba(11,11,11,0.06)_40%,rgba(11,11,11,0.62)_76%,rgba(11,11,11,0.92)_100%)]" />
@@ -80,11 +64,27 @@ export function LandingPage() {
         </div>
       </header>
 
-      {/* Centered Lower Glassmorphic Intro Copy + Single Primary CTA Button */}
-      <main className="relative z-10 flex-1 flex flex-col items-center justify-end px-4 sm:px-6 pb-7 sm:pb-11 lg:pb-12 pt-4">
+      {/* Vertical Centered Column: Logo Above Glassmorphic Intro Copy + CTA (Zero Overlap) */}
+      <main className="relative z-10 flex-1 w-full flex flex-col items-center justify-center gap-6 px-4 sm:px-6 py-6 sm:py-8 lg:py-10">
+        {/* Square Architectural Glass Container Holding the Real Uncropped Square Logo */}
+        <div className="landing-square-logo-frame relative aspect-square h-[min(35dvh,76vw,380px)] max-h-[35dvh] min-h-[168px] w-auto max-w-full shrink-0 rounded-3xl p-2 sm:p-3 overflow-hidden">
+          <div className="w-full h-full rounded-2xl overflow-hidden bg-black flex items-center justify-center">
+            <img
+              src={withBase(BRAND_INFO.logoSrc)}
+              alt="لوگوی گروه صنعتی ایران شرق — بالابر آسانسوری و دکوراسیون داخلی"
+              width={1024}
+              height={1024}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className="max-h-full max-w-full w-auto h-full object-contain opacity-[0.88]"
+            />
+          </div>
+        </div>
+
         <section
           aria-label={`معرفی ${BRAND_INFO.name}`}
-          className="landing-enter w-full max-w-3xl rounded-3xl px-5 py-6 sm:px-9 sm:py-8 lg:px-11 lg:py-9 text-center backdrop-blur-md bg-[#0B0B0B]/64 border border-[#D4AF37]/30 shadow-[0_24px_70px_-20px_rgba(0,0,0,0.92),inset_0_1px_0_rgba(255,255,255,0.14)]"
+          className="landing-enter w-full max-w-3xl shrink-0 rounded-3xl px-5 py-6 sm:px-9 sm:py-8 lg:px-11 lg:py-9 text-center backdrop-blur-md bg-[#0B0B0B]/64 border border-[#D4AF37]/30 shadow-[0_24px_70px_-20px_rgba(0,0,0,0.92),inset_0_1px_0_rgba(255,255,255,0.14)]"
         >
           <p className="text-[0.95rem] sm:text-lg lg:text-[1.16rem] font-medium leading-[1.95] sm:leading-[2.05] text-[#F5F5F5] max-w-2xl mx-auto">
             {BRAND_INFO.officialIntro}
