@@ -152,9 +152,33 @@ export const SUB_CATEGORY_LABELS: Record<SubCategory, string> = {
   'cabinet-mdf': 'کابینت و کم MDF',
 };
 
-// All 51 verified uploaded photos (39 elevators + 12 wood decorations)
-// Ordered with top highlights from both pillars interleaved in the initial 12 cards
+// All 53 verified uploaded photos (41 elevators + 12 wood decorations)
+// Ordered with top highlights from both pillars interleaved in the initial cards
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
+  {
+    id: 'work-43',
+    code: 'EL-43',
+    title: 'بالابر فروشگاهی و کارگاهی با سکوی ورق آجدار',
+    category: 'elevator',
+    subCategory: 'industrial-cargo',
+    subCategoryLabel: 'صنعتی و کارگاهی',
+    description:
+      'اجرای بالابر باربر کم‌جا در فضای فروشگاه با سکوی ورق آجدار مقاوم، ریل‌های هدایت و کلید فرمان دوحالته.',
+    src: '/assets/aistudio/Screenshot_20261205_191330_Video_Player_fe4778c8.jpg',
+    featured: true,
+  },
+  {
+    id: 'work-44',
+    code: 'EL-44',
+    title: 'سازه ریلی، فلکه و سیم‌بکسل دوبل بالابر فروشگاهی',
+    category: 'elevator',
+    subCategory: 'industrial-cargo',
+    subCategoryLabel: 'صنعتی و کارگاهی',
+    description:
+      'نمای کامل ستون، ریل‌های عمودی، مجموعه فلکه‌ها و سیم‌بکسل دوبل ایمن بالابر تجاری و کارگاهی.',
+    src: '/assets/aistudio/IMG_20261204_204719_1c99befb.jpg',
+    featured: true,
+  },
   {
     id: 'work-18',
     code: 'EL-18',

@@ -136,11 +136,27 @@ test('all 12 multi-page HTML files exist, have RTL fa attributes, unique SEO tit
   scanDir(path.resolve(process.cwd(), 'src'));
 });
 
-test('category counts match all 51 uploaded project photos (39 elevators + 12 wood)', () => {
+test('category counts match all 53 uploaded project photos (41 elevators + 12 wood) and new lift photos appear first', () => {
   const counts = getCategoryCounts(PORTFOLIO_ITEMS);
-  assert.equal(counts.elevator, 39);
+  assert.equal(counts.elevator, 41);
   assert.equal(counts.wood, 12);
-  assert.equal(counts.all, 51);
+  assert.equal(counts.all, 53);
+
+  const elevatorItems = filterPortfolioItems(PORTFOLIO_ITEMS, {
+    category: 'elevator',
+    subCategory: 'all',
+    query: '',
+  });
+  assert.equal(elevatorItems[0].id, 'work-43');
+  assert.equal(elevatorItems[1].id, 'work-44');
+
+  const industrialItems = filterPortfolioItems(PORTFOLIO_ITEMS, {
+    category: 'elevator',
+    subCategory: 'industrial-cargo',
+    query: '',
+  });
+  assert.equal(industrialItems[0].id, 'work-43');
+  assert.equal(industrialItems[1].id, 'work-44');
 });
 
 test('Persian numeral and Arabic/Persian character normalization works accurately', () => {
