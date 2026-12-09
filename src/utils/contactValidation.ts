@@ -24,7 +24,7 @@ export const SERVICE_OPTIONS = [
   'بالابر صنعتی، کارگاهی و تجاری',
   'بالابر معلول‌بر و پله‌پیما',
   'دکوراسیون داخلی و مصنوعات چوبی (MDF)',
-  'درخواست کارشناسی رایگان در محل',
+  'درخواست بازدید و کارشناسی در محل',
 ] as const;
 
 export function normalizeIranPhone(raw: string): string {

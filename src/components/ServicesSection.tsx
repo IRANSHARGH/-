@@ -155,7 +155,7 @@ export function ServicesSection({
                   روند اجرای پروژه
                 </p>
                 <h3 className="text-xl sm:text-2xl font-bold text-[#F5F5F5]">
-                  از کارشناسی رایگان تا تحویل نهایی
+                  از بازدید و کارشناسی تا تحویل نهایی
                 </h3>
               </div>
               <a

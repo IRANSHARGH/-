@@ -367,7 +367,7 @@ export function Navbar({ activePage, onOpenPhoneModal }: NavbarProps) {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-xl border border-neutral-700 bg-[#171717] text-[#F5F5F5] hover:border-[#D4AF37] text-xs sm:text-sm font-medium transition-colors"
               >
-                <span>درخواست کارشناسی رایگان</span>
+                <span>درخواست بازدید و کارشناسی</span>
               </a>
             </div>
           </aside>

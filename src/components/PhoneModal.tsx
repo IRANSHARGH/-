@@ -138,7 +138,7 @@ export function PhoneModal({ isOpen, onClose }: PhoneModalProps) {
             href={SITE_ROUTES.contact.path}
             className="text-xs sm:text-sm font-medium text-[#D4AF37] hover:text-[#E5C76B] transition-colors"
           >
-            صفحه تماس و فرم کارشناسی رایگان
+            صفحه تماس و فرم درخواست کارشناسی
           </a>
 
           <button

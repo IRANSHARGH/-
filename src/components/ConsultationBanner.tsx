@@ -11,8 +11,8 @@ interface ConsultationBannerProps {
 }
 
 export function ConsultationBanner({
-  title = 'نیاز به بازدید فنی و کارشناسی رایگان دارید؟',
-  description = 'برای کارشناسی رایگان و مشاوره با ما تماس بگیرید.',
+  title = 'نیاز به بازدید فنی و کارشناسی دارید؟',
+  description = 'برای بازدید و کارشناسی با هزینه مناسب و مشاوره با ما تماس بگیرید.',
   serviceParam = 'assessment',
   onOpenPhoneModal,
 }: ConsultationBannerProps) {
@@ -35,7 +35,7 @@ export function ConsultationBanner({
             href={buildContactUrl({ service: serviceParam })}
             className="btn-gold-gradient inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap"
           >
-            <span>درخواست مشاوره رایگان</span>
+            <span>درخواست مشاوره و کارشناسی</span>
             <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
           </a>
 

@@ -253,7 +253,7 @@ test('contact form validation catches empty/invalid fields and accepts Persian m
   const emptyErrors = validateContactForm({
     fullName: '',
     phone: '',
-    serviceType: 'درخواست کارشناسی رایگان در محل',
+    serviceType: 'درخواست بازدید و کارشناسی در محل',
     projectRef: '',
     message: '',
   });
@@ -369,6 +369,7 @@ test('no unprofessional item counts or phone-line counts appear in HTML pages or
     'مسکونی و پانوراما',
     'پانوراما دو',
     'مکانیزم',
+    'رایگان',
     'process.env',
     'GEMINI_API_KEY',
   ];

@@ -25,7 +25,7 @@ export function Footer({ hideContactHub = false }: FooterProps) {
         }`}
       >
         {!hideContactHub && (
-          /* Unified Contact & Free Assessment Hub (Single Reference) */
+          /* Unified Contact & Assessment Hub (Single Reference) */
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-6 space-y-4">
               <a
@@ -47,7 +47,7 @@ export function Footer({ hideContactHub = false }: FooterProps) {
               </a>
 
               <p className="text-sm text-[#CCCCCC] leading-relaxed max-w-md">
-                برای کارشناسی رایگان و مشاوره با ما تماس بگیرید.
+                برای بازدید و کارشناسی با هزینه مناسب و مشاوره با ما تماس بگیرید.
               </p>
 
               <div className="pt-1">
@@ -55,7 +55,7 @@ export function Footer({ hideContactHub = false }: FooterProps) {
                   href={buildContactUrl({ service: 'assessment' })}
                   className="btn-gold-gradient inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap"
                 >
-                  <span>درخواست کارشناسی رایگان</span>
+                  <span>درخواست بازدید و کارشناسی</span>
                   <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
                 </a>
               </div>

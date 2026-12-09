@@ -60,7 +60,7 @@ export function HomePage() {
                   </h1>
 
                   <p className="text-sm sm:text-base text-[#CCCCCC] leading-relaxed">
-                    طراحی، ساخت و اجرای مستقیم با کیفیت استاندارد و کارشناسی رایگان.
+                    طراحی، ساخت و اجرای مستقیم با کیفیت استاندارد و کارشناسی با هزینه مناسب.
                   </p>
                 </div>
 
@@ -70,7 +70,7 @@ export function HomePage() {
                     className="btn-gold-gradient inline-flex items-center justify-center gap-2 min-h-[48px] px-7 py-3 rounded-xl text-sm sm:text-base font-bold whitespace-nowrap"
                   >
                     <PhoneCall className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    <span>مشاوره رایگان</span>
+                    <span>درخواست مشاوره</span>
                   </a>
                 </div>
               </div>

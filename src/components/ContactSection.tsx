@@ -161,13 +161,13 @@ export function ContactSection({
         {showHeader && (
           <div className="max-w-2xl space-y-2.5">
             <p className="text-xs sm:text-sm font-medium text-[#D4AF37]">
-              ارتباط مستقیم و کارشناسی رایگان
+              ارتباط مستقیم و کارشناسی تخصصی
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#F5F5F5] leading-snug">
               تماس با گروه صنعتی ایران شرق
             </h2>
             <p className="text-sm sm:text-base text-[#CCCCCC] leading-[1.85]">
-              برای هماهنگی بازدید رایگان، استعلام قیمت بالابر یا مشاوره طراحی دکوراسیون چوبی، مستقیماً تماس بگیرید یا فرم درخواست زیر را تکمیل کنید.
+              برای هماهنگی بازدید و کارشناسی با هزینه مناسب، استعلام قیمت بالابر یا مشاوره طراحی دکوراسیون چوبی، مستقیماً تماس بگیرید یا فرم درخواست زیر را تکمیل کنید.
             </p>
           </div>
         )}
@@ -251,7 +251,7 @@ export function ContactSection({
                 <form onSubmit={handleSubmit} noValidate className="space-y-5">
                   <div className="space-y-1">
                     <h3 className="text-lg sm:text-xl font-bold text-[#F5F5F5]">
-                      فرم درخواست مشاوره و کارشناسی رایگان
+                      فرم درخواست مشاوره و کارشناسی
                     </h3>
                     <p className="text-xs sm:text-sm text-[#CCCCCC]">
                       مشخصات پروژه را وارد کنید تا متن درخواست شما به‌صورت دقیق و آماده ارسال تنظیم شود.
